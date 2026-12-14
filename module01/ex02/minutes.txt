@@ -1,0 +1,30 @@
+Discovery Piscine - AI Fundamentals — 42 Amman 8
+
+MINUTES — AUBE Range Marketing Launch Meeting
+
+- Date: 14 December 2026
+- Participants: Project Manager (Speaker 1), Marek Nowak (Speaker 2), Leo (Speaker 3), Sofia Reyes (Speaker 4)
+
+DECISIONS
+
+- The final retail price for the AUBE bedside lamp is €79, replacing the initially proposed price of €89.
+- The photo shoot will take place in 14 days, as this is the photographer's next available date.
+- The advertising budget proposal is reduced from €15,000 to €12,000 and will be submitted to the finance department for approval.
+- The influencer strategy will be decided after the advertising budget has been approved.
+
+ACTIONS
+
+| What | Who | By when |
+|------|-----|---------|
+| Confirm the photo shoot booking with the photographer. | Project Manager | Before the photo shoot |
+| Prepare and send the photo shoot brief. | Sofia Reyes | Within 1 week |
+| Deliver the 3 matt brass prototypes. | Thomas Petit | In 9 days |
+| Send the revised advertising budget breakdown for €12,000. | Leo | In 4 days |
+| Submit the €12,000 advertising budget proposal to the finance department for approval. | Marek Nowak | In 8 days |
+| Send the influencer list with estimated costs. | Leo | In 8 days |
+
+OPEN ISSUES
+
+- The €12,000 advertising budget is not yet approved by the finance department.
+- The influencer strategy is not yet decided: it remains unclear whether influencers will be paid or receive lamps instead.
+- The final selection of influencers and the associated costs will be reviewed after the budget is approved.
